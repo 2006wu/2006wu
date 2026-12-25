@@ -32,8 +32,11 @@ Contributed to **Navigation** and **Main** at DIT Robotics. The public SIMA work
 | Area | Tools |
 | :--- | :--- |
 | Robotics | ![ROS 2](https://img.shields.io/badge/ROS_2-27364C?logo=ros) ![Nav2](https://img.shields.io/badge/Nav2-27364C) ![Gazebo](https://img.shields.io/badge/Gazebo-27364C?logo=gazebo) |
-| Languages | ![Python](https://img.shields.io/badge/Python-27364C?logo=python) ![C++](https://img.shields.io/badge/C%2B%2B-27364C?logo=cplusplus) ![Bash](https://img.shields.io/badge/Bash-27364C?logo=gnubash) |
-| ML and tooling | ![TensorFlow](https://img.shields.io/badge/TensorFlow-27364C?logo=tensorflow) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-27364C?logo=onnx) ![Docker](https://img.shields.io/badge/Docker-27364C?logo=docker) ![Linux](https://img.shields.io/badge/Linux-27364C?logo=linux) |
+| Embedded | ![STM32](https://img.shields.io/badge/STM32-27364C?logo=stmicroelectronics) |
+| Languages | ![C](https://img.shields.io/badge/C-27364C?logo=c) ![C++](https://img.shields.io/badge/C%2B%2B-27364C?logo=cplusplus) ![Python](https://img.shields.io/badge/Python-27364C?logo=python) ![Bash](https://img.shields.io/badge/Bash-27364C?logo=gnubash) |
+| Machine Learning | ![TensorFlow](https://img.shields.io/badge/TensorFlow-27364C?logo=tensorflow) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-27364C?logo=onnx) |
+| Systems | ![Linux](https://img.shields.io/badge/Linux-27364C?logo=linux) ![Docker](https://img.shields.io/badge/Docker-27364C?logo=docker) |
+| Documentation | ![Markdown](https://img.shields.io/badge/Markdown-27364C?logo=markdown) |
 
 ## Learning Notes
 
