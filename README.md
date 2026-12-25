@@ -4,6 +4,7 @@
 
 ## About Me
 
+- 🎓 Undergraduate in Power Mechanical Engineering at National Tsing Hua University (NTHU).
 - 🤖 Robotics contributor at [DIT Robotics](https://github.com/DIT-ROBOTICS).
 - 🧭 Interested in robot localization, mapping, and path planning.
 - 🛠️ I build reproducible test environments and validate models from offline replay through on-device testing.
@@ -39,3 +40,10 @@ Contributed to **Navigation** and **Main** at DIT Robotics. The public SIMA work
 - [2D LiDAR SLAM](https://github.com/2006wu/Slam_learning) · A roadmap for building a SLAM pipeline from scratch with TurtleBot3 and Gazebo.
 
 [Public project index](https://github.com/2006wu/2006wu/blob/main/PROJECTS.md) · [All public repositories](https://github.com/2006wu?tab=repositories)
+
+## GitHub Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=2006wu&amp;show_icons=true&amp;theme=github_dark&amp;hide_rank=true">
+  <img alt="2006wu's public GitHub stats" src="https://github-readme-stats.vercel.app/api?username=2006wu&amp;show_icons=true&amp;theme=default&amp;hide_rank=true" width="360">
+</picture>
