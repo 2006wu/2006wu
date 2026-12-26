@@ -7,9 +7,9 @@
 | 儲存庫 | 內容 |
 | :--- | :--- |
 | [ai-self-driving-car](https://github.com/2006wu/ai-self-driving-car) | openpilot 編譯、資料重播與顯示的 Docker 環境，另有模型及診斷 Agent 實驗。 |
-| [Slam_learning](https://github.com/2006wu/Slam_learning) | 使用 TurtleBot3、Gazebo 和 ROS 2，從零實作 2D LiDAR SLAM 的學習專案。 |
+| [Slam_learning](https://github.com/2006wu/Slam_learning) | 使用 TurtleBot3、Gazebo 和 ROS 2 實作 2D LiDAR SLAM，核心可用 CMake 獨立測試。 |
 | [Eurobot-2026-SIMA](https://github.com/2006wu/Eurobot-2026-SIMA) | Eurobot 2026 SIMA 的定位、導航與 ROS 2 啟動套件。 |
-| [Almighty-shopping-car](https://github.com/2006wu/Almighty-shopping-car) | 清華大學動力機械工程學系 28 級畢業專題。 |
+| [Almighty-shopping-car](https://github.com/2006wu/Almighty-shopping-car) | 清大動機系畢業專題。[開發分支](https://github.com/2006wu/Almighty-shopping-car/tree/develop)包含購物車模擬、SLAM、導航與跟隨。 |
 | [nthu_shortest_path](https://github.com/2006wu/nthu_shortest_path) | 以 C 實作的格狀地圖路徑搜尋，包含地圖編輯與終端顯示。 |
 
 ## TDK 機器人系列
@@ -26,5 +26,8 @@
 
 ## 公開 Fork
 
-- 機器人與導航 · [Eurobot-2026-Localization](https://github.com/2006wu/Eurobot-2026-Localization)、[Navigation_Tutorial](https://github.com/2006wu/Navigation_Tutorial)
-- 深度學習 · [micrograd](https://github.com/2006wu/micrograd)
+| 儲存庫 | 入口 |
+| :--- | :--- |
+| [Eurobot-2026-Localization](https://github.com/2006wu/Eurobot-2026-Localization) | 定位參考，上游包含感測器融合、LiDAR 定位和里程計。 |
+| [Navigation_Tutorial](https://github.com/2006wu/Navigation_Tutorial) | Dijkstra／A* 練習。[個人練習分支](https://github.com/2006wu/Navigation_Tutorial/tree/2006wu_branch)。 |
+| [micrograd](https://github.com/2006wu/micrograd) | 自動微分參考，包含純 Python 核心、測試和教學 Notebook。 |
