@@ -28,4 +28,3 @@
 
 - 機器人與導航 · [Eurobot-2026-Localization](https://github.com/2006wu/Eurobot-2026-Localization)、[Navigation_Tutorial](https://github.com/2006wu/Navigation_Tutorial)
 - 深度學習 · [micrograd](https://github.com/2006wu/micrograd)
-- 容器工具 · [clawdbot-docker](https://github.com/2006wu/clawdbot-docker)
