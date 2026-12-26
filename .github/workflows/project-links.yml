@@ -1,0 +1,30 @@
+name: Public project links
+
+on:
+  pull_request:
+    paths:
+      - PROJECTS.md
+      - scripts/check_project_links.py
+      - .github/workflows/project-links.yml
+  push:
+    branches: [main]
+    paths:
+      - PROJECTS.md
+      - scripts/check_project_links.py
+      - .github/workflows/project-links.yml
+  schedule:
+    - cron: '13 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - run: python3 scripts/check_project_links.py
