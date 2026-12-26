@@ -10,10 +10,11 @@
 | [Slam_learning](https://github.com/2006wu/Slam_learning) | 使用 TurtleBot3、Gazebo 和 ROS 2，從零實作 2D LiDAR SLAM 的學習專案。 |
 | [Eurobot-2026-SIMA](https://github.com/2006wu/Eurobot-2026-SIMA) | Eurobot 2026 SIMA 的定位、導航與 ROS 2 啟動套件。 |
 | [Almighty-shopping-car](https://github.com/2006wu/Almighty-shopping-car) | 清華大學動力機械工程學系 28 級畢業專題。 |
-| [tdk_peace_and_joy](https://github.com/2006wu/tdk_peace_and_joy) | TDK 機器人工作區，包含 ROS、ROS 2、相機和導航套件。 |
-| [tdk_machine_v1](https://github.com/2006wu/tdk_machine_v1) | TDK 機器人 ROS 2 工作區，包含相機、RealSense、導航及 Raspberry Pi 相關套件。 |
-| [tdk_communication](https://github.com/2006wu/tdk_communication) | TDK 通訊工作區，包含韌體通訊和 Flask／ESP8266 元件。 |
 | [nthu_shortest_path](https://github.com/2006wu/nthu_shortest_path) | 以 C 實作的格狀地圖路徑搜尋，包含地圖編輯與終端顯示。 |
+
+## TDK 機器人系列
+
+[tdk_peace_and_joy](https://github.com/2006wu/tdk_peace_and_joy) 是系列主專案，包含 ROS 2 相機、RealSense、導航及 ROS 1 序列通訊。早期原型與歷史工作區列在主專案的 [相關儲存庫](https://github.com/2006wu/tdk_peace_and_joy#相關儲存庫)。
 
 ## 工具與網頁
 
@@ -25,6 +26,6 @@
 
 ## 公開 Fork
 
-- 機器人與導航 · [tdk_slam_ws](https://github.com/2006wu/tdk_slam_ws)、[Eurobot-2026-Localization](https://github.com/2006wu/Eurobot-2026-Localization)、[Navigation_Tutorial](https://github.com/2006wu/Navigation_Tutorial)
+- 機器人與導航 · [Eurobot-2026-Localization](https://github.com/2006wu/Eurobot-2026-Localization)、[Navigation_Tutorial](https://github.com/2006wu/Navigation_Tutorial)
 - 深度學習 · [micrograd](https://github.com/2006wu/micrograd)
 - 容器工具 · [clawdbot-docker](https://github.com/2006wu/clawdbot-docker)
