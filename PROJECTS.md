@@ -14,7 +14,7 @@
 
 ## TDK 機器人系列
 
-[tdk_peace_and_joy](https://github.com/2006wu/tdk_peace_and_joy) 是系列主專案，包含 ROS 2 相機、RealSense、導航及 ROS 1 序列通訊。早期原型與歷史工作區列在主專案的 [相關儲存庫](https://github.com/2006wu/tdk_peace_and_joy#相關儲存庫)。
+[tdk_peace_and_joy](https://github.com/2006wu/tdk_peace_and_joy) 是系列主專案，包含 ROS 2 相機、RealSense、導航及 ROS 1 序列通訊。
 
 ## 工具與網頁
 
